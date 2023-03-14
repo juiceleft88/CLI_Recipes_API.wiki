@@ -1,2 +1,2 @@
-Welcome to the CLICryptoAPI wiki!
-This command-line-interface will allow us to interact with a cryptocurrency API by way of JavaScript and Node.js. 
+Welcome to the CLI_Recipes_API wiki!
+This command-line-interface will allow us to interact with a food recipes API by way of JavaScript and Node.js. 
