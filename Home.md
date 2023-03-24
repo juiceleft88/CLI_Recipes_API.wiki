@@ -1,4 +1,4 @@
-# Welcome to the CLI_Recipes_API wiki!
+# Welcome to TheMealDB CLI wiki!
 This command-line-interface will allow us to interact with a food recipes API by way of JavaScript and Node.js.
 
 The API we have chosen is theMealDB.com, which features a collection of recipes that can be filtered and searched by category, 
